@@ -1,6 +1,6 @@
-Data Warehouse and Analytics Project
+# Data Warehouse and Analytics Project
 
-I
+
 
 Welcome to the Data Warehouse and Analytics Project repository!
 
